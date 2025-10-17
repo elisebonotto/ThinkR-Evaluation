@@ -1,0 +1,15 @@
+Package: elisebonotto
+Title: Evaluation ThinkR Shiny
+Version: 0.0.0.9000
+Authors@R: 
+    person("Elise", "Bonotto", , "elise.bonotto@pierre-fabre.com", role = c("aut", "cre"))
+Description: Ce package permet de ‘Dire Bonjour’ avec une fonction, rendre les données “pays” disponibles, et accéder au fichier ‘chatton.png’.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    glue
+Depends: 
+    R (>= 3.5)
+LazyData: true
